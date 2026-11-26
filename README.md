@@ -1,13 +1,13 @@
-## Block Blast
+# Block Blast
 Un puzzle sur grille 9 x 9. Trois pièces sont proposées, tu les poses où tu veux.
 Une ligne ou une colonne pleine est effacée. La partie s'arrête quand aucune des pièces restantes ne peut être placée.
 
-# Comment jouer : 
+## Comment jouer : 
 Clic sur une pièce en bas, maintenir, déplacer sur la grille, relâcher pour la poser.
 Une prévisualisation montre où elle ira si le placement est valide. 
 Espace pour rejouer après la fin.
 
-# Spécifications :
+## Spécifications :
 
 • Fenêtre 650 x 770 px, cases de 50 px, 60 FPS
 
